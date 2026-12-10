@@ -58,6 +58,13 @@
           "type": "csv"
         }
       ]
+    },
+    {
+      "id": "building-rest-apis-with-fastapi",
+      "title": "Building REST APIs with FastAPI",
+      "description": "Build a REST API using FastAPI routes, Pydantic validation, and CRUD operations.",
+      "path": "assignments/building-rest-apis-with-fastapi",
+      "dueDate": "2026-12-17"
     }
   ]
 }
